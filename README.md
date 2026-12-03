@@ -28,11 +28,10 @@ It ignores capital letters and punctuation around words
 1. Install Python 3 or newer
 2. Click **Code**, then **Download ZIP**, and unzip it
 3. Open a terminal in the unzipped folder and run one of these:
--
-python3 name_list.py
-python3 number_guessing_game.py
-python3 word_counter.py
--
 
-- On Windows, use 'python' instead of 'python3'
-No extra packages are needed.
+- python3 name_list.py
+- python3 number_guessing_game.py
+- python3 word_counter.py
+(On Windows, use 'python' instead of 'python3')
+
+No extra packages are needed
